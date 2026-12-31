@@ -1,0 +1,16 @@
+{
+  "name": "TBI OS \u2014 Campus Incubator Platform",
+  "short_name": "TBI OS",
+  "description": "Multi-portal Technology Business Incubator operating system synced via GitHub Gist.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b0f17",
+  "theme_color": "#1e3a5f",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
